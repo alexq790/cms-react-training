@@ -1,0 +1,28 @@
+.button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: #111827;
+  color: white;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.button:hover {
+  background: #1f2937;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.ghost {
+  background: transparent;
+  color: #111827;
+  border-color: #d1d5db;
+}
+
+.ghost:hover {
+  background: #f3f4f6;
+}

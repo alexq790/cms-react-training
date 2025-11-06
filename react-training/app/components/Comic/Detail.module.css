@@ -1,0 +1,9 @@
+.detail {
+  display: inline-block;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 0.8rem;
+  color: #374151;
+}
